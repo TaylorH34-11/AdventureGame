@@ -1,0 +1,10 @@
+const readline = require("readline-sync");
+let playerName = "";
+let playerHealth = 100;
+let currentLocation = "Village";
+let gameRunning = true;
+let playerGold = 20;
+let inventory = [];
+playerName = readline.question("What is your name? ");
+console.log("Hey, " + playerName + ". Welcome to the game!");
+console.log(playerGold);
